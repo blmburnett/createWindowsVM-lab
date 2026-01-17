@@ -38,7 +38,7 @@ The goal of this lab was to successfully launch a Windows-based EC2 instance, ve
 
 ---
 
-### 3. Choose an Amazon Machine Image (AMI)
+### 3. Name/Tag & Choose an Amazon Machine Image (AMI)
 - Reviewed available AMI options:
   - Amazon Linux
   - macOS
